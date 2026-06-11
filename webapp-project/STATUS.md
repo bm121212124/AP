@@ -10,7 +10,15 @@
   - 리포지토리에 커밋 이력이 전혀 없는 빈 상태였음
 - **조치**: 본 스킵 사유만 기록하고 2단계 작업(RESEARCH.md, PLAN.md 수정, PROTOTYPE_SPEC.md 작성)은 수행하지 않고 종료합니다.
 
+### 3단계 스킵: 선행 단계 미완료
+
+- **사유**: 3단계(뼈대 코드 제작)는 2단계 완료를 전제로 합니다. 그러나 점검 결과 선행 조건이 충족되지 않았습니다.
+  - `STATUS.md`에 오늘 날짜의 "2단계 완료" 마커가 없음 (2단계 역시 "선행 단계 미완료"로 스킵된 상태)
+  - 3단계 입력물인 `webapp-project/PLAN.md`, `webapp-project/PROTOTYPE_SPEC.md`가 존재하지 않음 — 구현할 명세가 없음
+- **조치**: 본 스킵 사유만 기록하고 3단계 작업(`app-skeleton.html` 작성, `CODE_REVIEW.md` 작성)은 수행하지 않고 종료합니다.
+
 ### 후속 단계를 위한 당부
 
 1. **1단계 담당**에게: `webapp-project/PLAN.md`(아이디어·핵심 기능·화면 정의)를 작성하고, `STATUS.md`에 오늘 날짜로 "1단계 완료" 마커를 남겨 주세요.
 2. 1단계가 완료되면 2단계를 재실행하세요. 2단계는 `PLAN.md`를 입력으로 `RESEARCH.md` → `PLAN.md`(2단계 수정 섹션) → `PROTOTYPE_SPEC.md` 순서로 산출물을 만듭니다.
+3. 2단계가 완료되어 `PROTOTYPE_SPEC.md`와 "2단계 완료" 마커가 생기면 3단계를 재실행하세요. 3단계는 `PROTOTYPE_SPEC.md`를 입력으로 `app-skeleton.html`(전 기능 동작하는 단일 HTML)과 `CODE_REVIEW.md`(자체 검수 기록)를 만듭니다.
